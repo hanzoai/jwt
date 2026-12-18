@@ -11,7 +11,7 @@ import (
 
 	jose "github.com/go-jose/go-jose/v4"
 	gojwt "github.com/golang-jwt/jwt/v5"
-	"github.com/luxfi/crypto/mldsa"
+	"lux.network/crypto/mldsa"
 )
 
 // JSONWebKeySet is a JWKS document that carries both traditional (RSA/EC) keys

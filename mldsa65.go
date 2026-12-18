@@ -2,7 +2,7 @@
 
 // mldsa65.go implements a jwt.SigningMethod for ML-DSA-65 (FIPS 204), NIST
 // Level 3 (192-bit) post-quantum module-lattice signatures. It delegates to
-// github.com/luxfi/crypto/mldsa. Algorithm identifier: "MLDSA65".
+// lux.network/crypto/mldsa. Algorithm identifier: "MLDSA65".
 //
 // Unlike RSA/EC keys, ML-DSA keys are not wrapped in x509 certificates: the
 // certificate field carries a PEM block "MLDSA65 PUBLIC KEY" with the raw
@@ -16,7 +16,7 @@ import (
 	"errors"
 
 	gojwt "github.com/golang-jwt/jwt/v5"
-	"github.com/luxfi/crypto/mldsa"
+	"lux.network/crypto/mldsa"
 )
 
 const algMLDSA65 = "MLDSA65"
